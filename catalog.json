@@ -53,14 +53,14 @@
       "id": "porpoise-dolphin-ps5",
       "title": "Porpoise (GameCube / Wii)",
       "platform": "ps5",
-      "version": "v5.0",
-      "size": "27.87MB",
+      "version": "v5.1",
+      "size": "28.68MB",
       "description": "Porpoise v3.0 — GameCube + Wii emulator (Dolphin).\n\nINSTALL\n1. PPSA99764/ → /data/homebrew/PPSA99764/\n2. Register with ShadowMountPlus 1.7beta4+.\n\nBEFORE YOU PLAY\n• Games → /data/porpoise/games/ or USB.\n• Load kstuff + supported jailbreak (etaHEN, etc.).\n• Keep saves in /data/porpoise/ when updating.\n\nIF IT WON'T START\n• Check ShadowMount+ version, folder and eboot.bin.\n• Can't access /data? Check etaHEN Legacy Command Server.\n• Use FTP binary transfers when copying files.",
       "cover": "https://raw.githubusercontent.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/Main/sce_sys/icon0.png",
       "files": [
         {
-          "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
-          "name": "Porpoise-5.0.zip"
+          "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
+          "name": "Porpoise-5.1.zip"
         }
       ],
       "title_id": "PPSA99764"
@@ -69,14 +69,14 @@
       "id": "psswanstation-ps1",
       "title": "PSSwanStation (PlayStation 1)",
       "platform": "ps5",
-      "version": "build32",
-      "size": "38.67MB",
+      "version": "build33",
+      "size": "38.71MB",
       "description": "PSSwanStation build 24 — PlayStation 1 emulator (SwanStation).\n\nINSTALL\n1. PPSA99248/ → /data/homebrew/PPSA99248/\n2. Check eboot.bin and sce_sys/ are directly inside.\n\nBEFORE YOU PLAY\n• Run kstuff + ShadowMount/homebrew title loader.\n• Games → PPSA99248/games/ (.chd, .cue/.bin, .iso, etc.).\n• BIOS optional: built-in OpenBIOS works; own PS1 BIOS → PPSA99248/bios/.\n• No extra helper ELF needed for basic local use.\n\nIF IT WON'T START\n• Check title folder, eboot.bin and kstuff.\n• Black screen? Check PPSA99248/psswanstation-boot.log.\n• Hold L1 + R1 at start for Safe start.\n• USB/external files need Lapy service or elfldr on port 9021.",
       "cover": "https://raw.githubusercontent.com/Press5elect/PSSwanStation/ps5-port/ps5/sce_sys/icon0.png",
       "files": [
         {
-          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
-          "name": "PSSwanStation-PS5-PPSA99248-build32.zip"
+          "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip",
+          "name": "PSSwanStation-PS5-PPSA99248-build33.zip"
         }
       ],
       "title_id": "PPSA99248"
